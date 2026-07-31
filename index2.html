@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing Card</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f4f4f4;
+    font-family:Arial, sans-serif;
+}
+#app {
+    display: flex;
+    gap: 20px;
+}
+
+/* CARD */
+.pricing {
+    width: 300px;
+    background-color: #fff;
+    box-shadow: 0 0 10px #ccc;
+    padding: 20px;
+    text-align: left;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.pricing:hover{
+    transform: translateY(-5px);
+}
+
+/* TITLE */
+.title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom:10px;
+}
+
+/* PRICE */
+.price {
+    font-size: 18px;
+    color: green;
+    margin-bottom:15px;
+}
+
+/* FEATURES */
+.features {
+    list-style: none;
+    padding-left: 0;
+}
+
+.features li {
+    padding: 6px;
+    border-bottom: 1px solid #eee;
+}
+
+/* BUTTON */
+.btn {
+    background: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 15px;
+    width:100%;
+    cursor:pointer;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.btn:hover {
+    background: darkblue;
+}
+</style>
+</head>
+
+<body>
+
+<div id="app"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
